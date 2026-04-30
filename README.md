@@ -1,5 +1,34 @@
-# Vue 3 + Vite
+# V# Лабораторна робота №7
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+## Тема: Розробка вебзастосунків Vue.js
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+### Мета роботи
+
+Ознайомлення з Vue.js, створення вебзастосунків за допомогою Vue CLI, Visual Studio Code та системи керування версіями Git і GitHub.
+
+### Виконані завдання
+
+1. Створено вебзастосунок бронювання подорожі на Місяць компанії Relecloud.
+2. Реалізовано:
+
+   * відображення списку пропозицій
+   * форму бронювання
+   * вибір тарифу
+   * підтвердження бронювання
+   * список заброньованих місць
+3. Використано компоненти:
+
+   * Host.vue
+   * BookingList.vue
+4. Реалізовано:
+
+   * props
+   * methods
+   * events
+   * computed властивості
+   * двостороннє зв’язування (v-model)
+5. Проєкт завантажено на GitHub.
+
+### Висновок
+
+Під час виконання лабораторної роботи було отримано практичні навички створення вебзастосунків за допомогою Vue.js, роботи з компонентами, подіями та формами, а також використання Git та GitHub для керування версіями проєкту.
